@@ -7,7 +7,6 @@
 </div>
 
 <div align="center">
-
   ## What's inside
 
   This repository includes a universal UI/UX refinement prompt to help improve an existing application's visual consistency, usability, accessibility, and responsive behavior.
